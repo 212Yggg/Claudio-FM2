@@ -200,6 +200,12 @@ docs/
 - Fish TTS 为可选功能，不影响核心播放体验
 - 本项目仅供学习和个人使用
 
+## Credits
+
+The creative inspiration for Claudio FM came from the Douyin creator mmguo.
+
+Reference: https://github.com/bingyanglu/Claudio-FM
+
 ## License
 
 MIT
