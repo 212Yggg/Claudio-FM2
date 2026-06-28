@@ -2,7 +2,7 @@
 # Deploy fixed TTS service (subprocess-based) to server
 # Run from local machine: bash deploy_tts_fix.sh
 
-SERVER="root@8.136.124.24"
+SERVER="root@YOUR_SERVER_IP"
 SSH="ssh -i ~/.ssh/id_music_radio"
 SCP="scp -i ~/.ssh/id_music_radio"
 

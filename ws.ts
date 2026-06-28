@@ -1,4 +1,4 @@
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://8.136.124.24:8000";
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 const WS_URL = BASE_URL.replace(/^http/, "ws");
 
 type EventHandler = (data: any) => void;

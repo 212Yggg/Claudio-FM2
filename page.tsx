@@ -134,7 +134,7 @@ function MainPage() {
         ]);
       }
       if (data.tts_url && ttsAudioRef.current) {
-        const ttsUrl = data.tts_url.startsWith("http") ? data.tts_url : "http://8.136.124.24:8000" + data.tts_url;
+        const ttsUrl = data.tts_url.startsWith("http") ? data.tts_url : (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000") + data.tts_url;
         ttsAudioRef.current.src = ttsUrl;
         ttsAudioRef.current.play().catch(() => {});
       }
@@ -166,7 +166,7 @@ function MainPage() {
         ]);
       }
       if (data.tts_url && ttsAudioRef.current) {
-        const ttsUrl = data.tts_url.startsWith("http") ? data.tts_url : "http://8.136.124.24:8000" + data.tts_url;
+        const ttsUrl = data.tts_url.startsWith("http") ? data.tts_url : (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000") + data.tts_url;
         ttsAudioRef.current.src = ttsUrl;
         ttsAudioRef.current.play().catch(() => {});
       }
@@ -261,7 +261,7 @@ function MainPage() {
           ]);
         }
         if (data.tts_url && ttsAudioRef.current) {
-          const ttsUrl = data.tts_url.startsWith("http") ? data.tts_url : "http://8.136.124.24:8000" + data.tts_url;
+          const ttsUrl = data.tts_url.startsWith("http") ? data.tts_url : (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000") + data.tts_url;
           ttsAudioRef.current.src = ttsUrl;
           ttsAudioRef.current.play().catch(() => {});
         }
